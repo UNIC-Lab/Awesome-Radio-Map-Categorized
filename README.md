@@ -25,9 +25,9 @@ If you find this repository helpful, please cite the tutorial paper:
 
 | Collection | Journals | Conferences | Preprints | Other¹ | Total |
 |:--|--:|--:|--:|--:|--:|
-| [With code](#papers-with-code) | 24 | 9 | 6 | 0 | **39** |
+| [With code](#papers-with-code) | 24 | 10 | 6 | 0 | **40** |
 | [Without code](#papers-without-code) | 155 | 153 | 45 | 2 | **355** |
-| **All entries** | **179** | **162** | **51** | **2** | **394** |
+| **All entries** | **179** | **163** | **51** | **2** | **395** |
 
 ¹ Other comprises one [book chapter](#books-and-chapters) and one [related-method paper](#related-methods), counted separately from the core journal list.
 
@@ -114,8 +114,10 @@ If you find this repository helpful, please cite the tutorial paper:
 ### Conferences
 
 <details open>
-<summary><strong>2026</strong> <sub>3 papers</sub></summary>
+<summary><strong>2026</strong> <sub>4 papers</sub></summary>
 
+- **Channel Knowledge Maps for FR3 UAV Base Stations: Dataset and ML-based Modeling**<br>
+  *IEEE GLOBECOM Workshops 2026* · [Paper](https://arxiv.org/abs/2610.06356) · [Code](https://github.com/unworthyzeus/CKMAttenuationPriors) · [Dataset](https://doi.org/10.5281/zenodo.21839567) · [WS-15 program](https://globecom2026.ieee-globecom.org/events/ws-15-5th-workshop-propagation-channel-models-and-evaluation-methodologies-6g-0) · `Accepted; linked version is a preprint`
 - **iRadioDiff: Physics-Informed Diffusion Model for Indoor Radio Map Construction and Localization**<br>
   *IEEE ICC 2026* · [Paper](https://doi.org/10.1109/ICC59461.2026.11587950) · [Code](https://github.com/UNIC-Lab/iRadioDiff)
 - **OpenPathNet: An Open-Source RF Multipath Data Generator for AI-Driven Wireless Systems**  
